@@ -1,0 +1,44 @@
+# Neon Pyramid Knife Shave
+
+**Category:** Kinetic Sand · **Video #0107** · 8 sec · vertical 9:16
+
+## Higgsfield Prompt
+
+```
+Tight cinematic close-up with shallow depth of field, a sharp knife shaves thin sheets off a sharp pyramid of neon green kinetic sand, each slice curls, hesitates, and cascades into soft rubble, soft studio lighting with gentle reflections, on brushed steel, a gentle granular sift and crumble, no music, no voice, the action completes cleanly within the shot
+```
+
+---
+
+## YouTube Shorts
+
+**Title:**
+Cutting a neon sand pyramid feels illegal 😮‍💨 #Shorts
+
+**Description:**
+One clean cut through a neon sand pyramid — that layered crumble and soft crunch is pure ASMR. 8 seconds of calm.
+Subscribe for a new 8-second satisfying video every day.
+#Shorts #ASMR #Satisfying #kineticsand
+
+**Tags:**
+kineticsand, sandasmr, crunchasmr, sandcutting, satisfyingsand, asmr, satisfying, oddly satisfying, 8 second video, ai video, shorts
+
+---
+
+## Instagram Reels
+
+**Caption:**
+The edges before the collapse 😤
+Neon sand pyramid — 8 seconds of pure satisfaction. Follow for daily ASMR ✨
+.
+.
+.
+#kineticsand #sandasmr #crunchasmr #sandcutting #satisfyingsand #asmr #relaxing #shorts #asmrvideo #asmrsounds #calm #aiart #satisfyingvideo #reels #oddlysatisfying #stressrelief #sleepaid
+
+---
+
+## Facebook Reels
+
+**Caption:**
+8 seconds of kinetic sand therapy. Tag someone who needs to hear this crunch.
+#kineticsand #sandasmr #asmr #satisfying
